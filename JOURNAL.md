@@ -24,8 +24,6 @@ However, after researching potential solutions, I realised that, to meet my end-
 
 Therefore, I need to incorporate a charging circuit, a battery management circuit to cut off power when the battery voltage is too low, and a boost converter to increase the output voltage.
 
-Image attached: Power bank module is what I want, (full battery management system) but it is not possible to find one that is widely avaliable and also charges small 400-600mAh lipos at a safe current.
-
 I found that using these as separate modules takes up a considerable amount of space, which conflicts with another key requirement: keeping the system compact. As a result, I decided to use a Seeed XIAO ESP32 series board instead of a generic ESP32 Super Mini, as it integrates battery charging and protection features into a much smaller package.
 
 However, I then realised that the XIAO cannot directly power a servo, as it does not provide a 5V output when running from battery power.
@@ -35,6 +33,8 @@ Additionally, power bank modules are relatively difficult to source reliably, an
 I also considered using a 9V battery, as suitable LDO regulators are cheap and widely available. However, 9V batteries are relatively bulky and can weigh up to 60g, making them unsuitable for lightweight water rockets.
 
 Ultimately, I decided to include a LiPo battery with overcharge and over-discharge protection, a compact boost converter, and an inexpensive, compatible charger in the BOM.
+
+Image attached: Power bank module is what I want, (full battery management system) but it is not possible to find one that is widely avaliable and also charges small 400-600mAh lipos at a safe current.
 
 ![](https://fabricate.hackclub-assets.com/9dd62dcbcef3728f3bd27237ceb069d6c27ef80526e8f63dd0caf6c50944037a/image-png/Screenshot%202026-12-08%20173004.png)
 
